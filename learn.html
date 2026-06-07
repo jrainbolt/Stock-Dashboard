@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwingScan | Learn Trading &amp; Options</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a class="brand-mark" href="index.html">SwingScan</a>
+        <div class="nav-links">
+          <a href="index.html">Dashboard</a>
+          <a class="active" href="learn.html">Learn</a>
+        </div>
+      </nav>
+
+      <header class="hero learn-hero">
+        <div>
+          <p class="eyebrow">Learning center</p>
+          <h1>Learn Trading &amp; Options</h1>
+          <p class="subtitle">
+            Beginner-friendly explanations of stock trading, technical analysis, options, and risk management.
+          </p>
+        </div>
+        <div class="disclaimer">Educational only. Not financial advice.</div>
+      </header>
+
+      <main class="learn-page">
+        <section class="learn-categories" aria-label="Learn sections">
+          <a class="category-card placeholder" href="#trading-basics">
+            <span>Trading Basics</span>
+            <strong>Coming soon</strong>
+          </a>
+          <a class="category-card placeholder" href="#technical-analysis">
+            <span>Technical Analysis</span>
+            <strong>Coming soon</strong>
+          </a>
+          <a class="category-card ready" href="#options-fundamentals">
+            <span>Options Fundamentals</span>
+            <strong>Available now</strong>
+          </a>
+          <a class="category-card placeholder" href="#option-greeks">
+            <span>Option Greeks</span>
+            <strong>Coming soon</strong>
+          </a>
+          <a class="category-card ready" href="#option-strategies">
+            <span>Option Strategies</span>
+            <strong>Available now</strong>
+          </a>
+          <a class="category-card placeholder" href="#risk-management">
+            <span>Risk Management</span>
+            <strong>Coming soon</strong>
+          </a>
+          <a class="category-card placeholder" href="#broker-guides">
+            <span>Broker Guides</span>
+            <strong>Coming soon</strong>
+          </a>
+        </section>
+
+        <section class="placeholder-strip" aria-label="Coming soon sections">
+          <article id="trading-basics" class="mini-placeholder">
+            <h2>Trading Basics</h2>
+            <p>Coming soon.</p>
+          </article>
+          <article id="technical-analysis" class="mini-placeholder">
+            <h2>Technical Analysis</h2>
+            <p>Coming soon.</p>
+          </article>
+          <article id="option-greeks" class="mini-placeholder">
+            <h2>Option Greeks</h2>
+            <p>Coming soon.</p>
+          </article>
+          <article id="risk-management" class="mini-placeholder">
+            <h2>Risk Management</h2>
+            <p>Coming soon.</p>
+          </article>
+          <article id="broker-guides" class="mini-placeholder">
+            <h2>Broker Guides</h2>
+            <p>Coming soon.</p>
+          </article>
+        </section>
+
+        <section id="options-fundamentals" class="education-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Core concepts</p>
+              <h2>Options Fundamentals</h2>
+              <p>
+                Options are contracts tied to an underlying asset such as a stock or ETF. They can be used
+                for speculation, hedging, income strategies, and defined-risk trades, but they require care
+                because time, volatility, and price direction all matter.
+              </p>
+            </div>
+            <span class="status-badge">Beginner</span>
+          </div>
+
+          <div class="example-box">
+            <span>Quick example</span>
+            <p>
+              If AAPL trades at $200 and you buy one $210 call for $3.00, the contract costs:
+              <strong>$3.00 x 100 = $300.</strong>
+            </p>
+          </div>
+
+          <div class="glossary-grid">
+            <article class="term-card">
+              <h3>What is an option?</h3>
+              <p>An option is a contract that gives the buyer a right tied to a stock or ETF. The seller takes on an obligation if the option is exercised or assigned.</p>
+            </article>
+            <article class="term-card">
+              <h3>Call option</h3>
+              <p>A call gives the buyer the right to buy shares at the strike price before or at expiration. Calls generally gain value when the stock rises.</p>
+            </article>
+            <article class="term-card">
+              <h3>Put option</h3>
+              <p>A put gives the buyer the right to sell shares at the strike price before or at expiration. Puts generally gain value when the stock falls.</p>
+            </article>
+            <article class="term-card">
+              <h3>Strike price</h3>
+              <p>The fixed price where the option can be exercised. A $210 call uses $210 as the purchase price for shares if exercised.</p>
+            </article>
+            <article class="term-card">
+              <h3>Expiration date</h3>
+              <p>The date when the option stops trading and either expires, is exercised, or is settled. Shorter expirations usually have less time value.</p>
+            </article>
+            <article class="term-card">
+              <h3>Premium</h3>
+              <p>The price paid for an option. Premium is quoted per share, so multiply by 100 for a standard contract.</p>
+            </article>
+            <article class="term-card">
+              <h3>Contract multiplier</h3>
+              <p>One standard option contract usually controls 100 shares. A $2.50 option usually costs $250 before commissions and fees.</p>
+            </article>
+            <article class="term-card">
+              <h3>Intrinsic value</h3>
+              <p>The value an option would have if exercised immediately. A $190 call has $10 intrinsic value if the stock trades at $200.</p>
+            </article>
+            <article class="term-card">
+              <h3>Extrinsic value</h3>
+              <p>The part of the premium beyond intrinsic value. It reflects time, volatility, demand, and uncertainty before expiration.</p>
+            </article>
+            <article class="term-card">
+              <h3>In the money</h3>
+              <p>An option with intrinsic value. A call is in the money when stock price is above the strike; a put is in the money when stock price is below the strike.</p>
+            </article>
+            <article class="term-card">
+              <h3>At the money</h3>
+              <p>The strike price is close to the current stock price. At-the-money options often have high time value because the outcome is uncertain.</p>
+            </article>
+            <article class="term-card">
+              <h3>Out of the money</h3>
+              <p>An option with no intrinsic value. It can still have extrinsic value if time remains before expiration.</p>
+            </article>
+            <article class="term-card">
+              <h3>Exercise</h3>
+              <p>Using the option right. Exercising a call buys shares at the strike; exercising a put sells shares at the strike.</p>
+            </article>
+            <article class="term-card">
+              <h3>Assignment</h3>
+              <p>When an option seller is required to fulfill the contract. Call assignment can require selling shares; put assignment can require buying shares.</p>
+            </article>
+            <article class="term-card">
+              <h3>Open interest</h3>
+              <p>The number of outstanding option contracts that have not been closed, exercised, or expired. Higher open interest can suggest better market participation.</p>
+            </article>
+            <article class="term-card">
+              <h3>Bid/ask spread</h3>
+              <p>The difference between what buyers are bidding and sellers are asking. Wider spreads can make entering or exiting more expensive.</p>
+            </article>
+            <article class="term-card">
+              <h3>Implied volatility</h3>
+              <p>The market's estimate of expected future movement. Higher implied volatility often means higher option premiums.</p>
+            </article>
+          </div>
+
+          <div class="formula-table-wrap">
+            <table class="formula-table">
+              <thead>
+                <tr>
+                  <th>Option type</th>
+                  <th>Breakeven at expiration</th>
+                  <th>Simple example</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Call</td>
+                  <td>Strike price + premium</td>
+                  <td>$210 strike + $3 premium = $213 breakeven</td>
+                </tr>
+                <tr>
+                  <td>Put</td>
+                  <td>Strike price - premium</td>
+                  <td>$190 strike - $4 premium = $186 breakeven</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="option-strategies" class="education-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Strategy map</p>
+              <h2>Option Strategies</h2>
+              <p>
+                These examples describe common structures at a high level. They are not recommendations;
+                each strategy depends on price, expiration, liquidity, implied volatility, and personal risk limits.
+              </p>
+            </div>
+            <span class="status-badge">11 strategies</span>
+          </div>
+
+          <div class="strategy-grid">
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Long Call</h3>
+                <span class="outlook bullish">Bullish</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Bullish</dd>
+                <dt>Construction</dt><dd>Buy 1 call option</dd>
+                <dt>Max profit</dt><dd>Theoretically unlimited</dd>
+                <dt>Max loss</dt><dd>Premium paid</dd>
+                <dt>Breakeven</dt><dd>Strike price + premium paid</dd>
+                <dt>Risk level</dt><dd>High</dd>
+              </dl>
+              <p>Long calls can lose value quickly if the stock does not move enough before expiration.</p>
+            </article>
+
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Long Put</h3>
+                <span class="outlook bearish">Bearish</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Bearish</dd>
+                <dt>Construction</dt><dd>Buy 1 put option</dd>
+                <dt>Max profit</dt><dd>Strike price minus premium, if the stock goes to zero</dd>
+                <dt>Max loss</dt><dd>Premium paid</dd>
+                <dt>Breakeven</dt><dd>Strike price - premium paid</dd>
+                <dt>Risk level</dt><dd>High</dd>
+              </dl>
+              <p>Long puts can hedge downside, but they still lose value if the move is too small or too slow.</p>
+            </article>
+
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Covered Call</h3>
+                <span class="outlook neutral">Neutral to bullish</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Neutral to moderately bullish</dd>
+                <dt>Construction</dt><dd>Own 100 shares and sell 1 call</dd>
+                <dt>Max profit</dt><dd>Call premium plus stock upside to the strike</dd>
+                <dt>Max loss</dt><dd>Stock downside, reduced by premium received</dd>
+                <dt>Breakeven</dt><dd>Stock cost basis - premium received</dd>
+                <dt>Risk level</dt><dd>Medium</dd>
+              </dl>
+              <p>Covered calls generate premium but can cap upside if the stock rallies above the call strike.</p>
+            </article>
+
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Cash-Secured Put</h3>
+                <span class="outlook neutral">Neutral to bullish</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Neutral to bullish</dd>
+                <dt>Construction</dt><dd>Sell 1 put and reserve cash to buy 100 shares</dd>
+                <dt>Max profit</dt><dd>Premium received</dd>
+                <dt>Max loss</dt><dd>Strike price minus premium, if the stock goes to zero</dd>
+                <dt>Breakeven</dt><dd>Strike price - premium received</dd>
+                <dt>Risk level</dt><dd>Medium to high</dd>
+              </dl>
+              <p>This strategy can lead to owning shares through assignment, so the cash reserve matters.</p>
+            </article>
+
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Bull Call Spread</h3>
+                <span class="outlook bullish">Bullish</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Moderately bullish</dd>
+                <dt>Construction</dt><dd>Buy a lower-strike call and sell a higher-strike call</dd>
+                <dt>Max profit</dt><dd>Strike width - net debit paid</dd>
+                <dt>Max loss</dt><dd>Net debit paid</dd>
+                <dt>Breakeven</dt><dd>Long call strike + net debit</dd>
+                <dt>Risk level</dt><dd>Medium</dd>
+              </dl>
+              <p>The spread lowers cost compared with a long call, but it also caps profit.</p>
+            </article>
+
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Bear Put Spread</h3>
+                <span class="outlook bearish">Bearish</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Moderately bearish</dd>
+                <dt>Construction</dt><dd>Buy a higher-strike put and sell a lower-strike put</dd>
+                <dt>Max profit</dt><dd>Strike width - net debit paid</dd>
+                <dt>Max loss</dt><dd>Net debit paid</dd>
+                <dt>Breakeven</dt><dd>Long put strike - net debit</dd>
+                <dt>Risk level</dt><dd>Medium</dd>
+              </dl>
+              <p>This can define downside risk, but profit is capped below the short put strike.</p>
+            </article>
+
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Bull Put Spread</h3>
+                <span class="outlook bullish">Bullish</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Neutral to bullish</dd>
+                <dt>Construction</dt><dd>Sell a higher-strike put and buy a lower-strike put</dd>
+                <dt>Max profit</dt><dd>Net credit received</dd>
+                <dt>Max loss</dt><dd>Strike width - net credit</dd>
+                <dt>Breakeven</dt><dd>Short put strike - net credit</dd>
+                <dt>Risk level</dt><dd>Medium to high</dd>
+              </dl>
+              <p>The goal is for the stock to stay above the short put, but assignment risk can still exist.</p>
+            </article>
+
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Bear Call Spread</h3>
+                <span class="outlook bearish">Bearish</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Neutral to bearish</dd>
+                <dt>Construction</dt><dd>Sell a lower-strike call and buy a higher-strike call</dd>
+                <dt>Max profit</dt><dd>Net credit received</dd>
+                <dt>Max loss</dt><dd>Strike width - net credit</dd>
+                <dt>Breakeven</dt><dd>Short call strike + net credit</dd>
+                <dt>Risk level</dt><dd>Medium to high</dd>
+              </dl>
+              <p>The spread defines risk, but losses can happen if the stock rises through the short call strike.</p>
+            </article>
+
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Straddle</h3>
+                <span class="outlook neutral">Big move either way</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Large move expected, direction uncertain</dd>
+                <dt>Construction</dt><dd>Buy 1 call and 1 put at the same strike and expiration</dd>
+                <dt>Max profit</dt><dd>Large if the stock moves far enough in either direction</dd>
+                <dt>Max loss</dt><dd>Total premium paid</dd>
+                <dt>Breakeven</dt><dd>Strike + total premium, or strike - total premium</dd>
+                <dt>Risk level</dt><dd>High</dd>
+              </dl>
+              <p>Straddles need a large move because two options are purchased and time decay can be heavy.</p>
+            </article>
+
+            <article class="strategy-card">
+              <div class="strategy-title">
+                <h3>Strangle</h3>
+                <span class="outlook neutral">Big move either way</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Large move expected, direction uncertain</dd>
+                <dt>Construction</dt><dd>Buy an out-of-the-money call and an out-of-the-money put</dd>
+                <dt>Max profit</dt><dd>Large if the stock moves far enough in either direction</dd>
+                <dt>Max loss</dt><dd>Total premium paid</dd>
+                <dt>Breakeven</dt><dd>Call strike + total premium, or put strike - total premium</dd>
+                <dt>Risk level</dt><dd>High</dd>
+              </dl>
+              <p>Strangles usually cost less than straddles, but they require a larger move to reach breakeven.</p>
+            </article>
+
+            <article class="strategy-card wide">
+              <div class="strategy-title">
+                <h3>Iron Condor</h3>
+                <span class="outlook neutral">Range-bound</span>
+              </div>
+              <dl>
+                <dt>Market outlook</dt><dd>Neutral, expecting the stock to stay inside a range</dd>
+                <dt>Construction</dt><dd>Sell an out-of-the-money put spread and an out-of-the-money call spread</dd>
+                <dt>Max profit</dt><dd>Net credit received</dd>
+                <dt>Max loss</dt><dd>Wider spread width - net credit</dd>
+                <dt>Breakeven</dt><dd>Short put strike - net credit, and short call strike + net credit</dd>
+                <dt>Risk level</dt><dd>Medium to high</dd>
+              </dl>
+              <p>Iron condors can benefit from range-bound movement, but sharp moves or volatility changes can hurt the position.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="warning-panel risk-reminder">
+          <p class="eyebrow">Options safety</p>
+          <h2>Risk Reminder</h2>
+          <ul>
+            <li>Options can expire worthless.</li>
+            <li>Leverage can magnify losses.</li>
+            <li>Spreads can reduce cost but also cap profit.</li>
+            <li>Selling options can involve assignment risk.</li>
+            <li>This site is educational only and not financial advice.</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

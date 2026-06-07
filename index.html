@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwingScan | Stock Analysis Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a class="brand-mark" href="index.html">SwingScan</a>
+        <div class="nav-links">
+          <a class="active" href="index.html">Dashboard</a>
+          <a href="learn.html">Learn</a>
+        </div>
+      </nav>
+
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Technical dashboard</p>
+          <h1>SwingScan</h1>
+          <p class="subtitle">Simple technical analysis for stocks and ETFs.</p>
+        </div>
+        <div class="disclaimer">Educational only. Not financial advice.</div>
+      </header>
+
+      <main>
+        <section class="toolbar" aria-label="Ticker search">
+          <form id="searchForm" class="search-form">
+            <label class="sr-only" for="tickerInput">Ticker symbol</label>
+            <input
+              id="tickerInput"
+              name="ticker"
+              type="text"
+              inputmode="latin"
+              autocomplete="off"
+              maxlength="8"
+              placeholder="Search ticker, e.g. NVDA"
+            />
+            <button type="submit">Search</button>
+          </form>
+
+          <div class="watchlist" aria-label="Watchlist">
+            <button type="button" data-ticker="AAPL">AAPL</button>
+            <button type="button" data-ticker="MSFT">MSFT</button>
+            <button type="button" data-ticker="NVDA">NVDA</button>
+            <button type="button" data-ticker="SPY">SPY</button>
+            <button type="button" data-ticker="QQQ">QQQ</button>
+            <button type="button" data-ticker="IWM">IWM</button>
+          </div>
+        </section>
+
+        <section id="message" class="message" aria-live="polite"></section>
+
+        <section id="dashboard" class="dashboard hidden" aria-live="polite">
+          <div class="stock-header">
+            <div>
+              <div class="ticker-row">
+                <h2 id="stockTicker">--</h2>
+                <span id="assetType" class="asset-badge">Stock</span>
+              </div>
+              <p id="stockName">Select a ticker to begin.</p>
+            </div>
+            <div id="ratingBadge" class="rating-badge neutral">Neutral</div>
+          </div>
+
+          <section class="metric-grid" aria-label="Price and fundamentals">
+            <article class="metric-card prominent">
+              <span>Current price</span>
+              <strong id="currentPrice">--</strong>
+              <small id="dailyChange">--</small>
+            </article>
+            <article class="metric-card">
+              <span>Market cap</span>
+              <strong id="marketCap">--</strong>
+            </article>
+            <article class="metric-card">
+              <span>P/E ratio</span>
+              <strong id="peRatio">--</strong>
+            </article>
+            <article class="metric-card">
+              <span>52-week high</span>
+              <strong id="weekHigh">--</strong>
+            </article>
+            <article class="metric-card">
+              <span>52-week low</span>
+              <strong id="weekLow">--</strong>
+            </article>
+            <article class="metric-card">
+              <span>Volume</span>
+              <strong id="volume">--</strong>
+            </article>
+          </section>
+
+          <section class="analysis-layout">
+            <article class="chart-panel">
+              <div class="panel-title">
+                <div>
+                  <h3>Price Trend</h3>
+                  <p>Close price with 20-day and 50-day moving averages</p>
+                </div>
+                <div class="legend">
+                  <span><i class="legend-price"></i>Price</span>
+                  <span><i class="legend-sma20"></i>SMA 20</span>
+                  <span><i class="legend-sma50"></i>SMA 50</span>
+                </div>
+              </div>
+              <canvas id="priceChart" width="960" height="420"></canvas>
+              <p class="chart-note">
+                Candlestick charts can be added later when open, high, low, and close data is available.
+              </p>
+            </article>
+
+            <aside class="side-panel">
+              <article class="indicator-card">
+                <span>20-day SMA</span>
+                <strong id="sma20">--</strong>
+              </article>
+              <article class="indicator-card">
+                <span>50-day SMA</span>
+                <strong id="sma50">--</strong>
+              </article>
+              <article class="indicator-card">
+                <span>RSI 14</span>
+                <strong id="rsi">--</strong>
+              </article>
+              <article class="signal-card">
+                <span>Signal</span>
+                <strong id="signalTitle">Neutral</strong>
+                <p id="signalSummary">Load a ticker to see the technical rating.</p>
+                <ul id="signalReasons"></ul>
+              </article>
+            </aside>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
